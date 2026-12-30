@@ -1,0 +1,571 @@
+html{
+	margin:0px;
+	padding:0px;
+}
+body{
+	font-family:Arial;
+	margin:0px;
+	padding:0px;
+	color:#555555;
+	font-size:13px;	
+	background:#eeeeee;
+	background: -webkit-gradient(linear, left top, left bottom, color-stop(0, #55aaff), color-stop(0.2, #ffffff));
+	background: -moz-linear-gradient(center top, #aaeeff 2%, #ffffff 20%);
+	filter:progid:DXImageTransform.Microsoft.Gradient(endColorstr='#aaeeff', startColorstr='#ffffff', gradientType='0');
+}
+h1{
+	margin:0px;
+	padding:0px;
+	font-size:22px;
+}
+h3{
+	margin:0px;
+	padding:0px;
+	font-weight:normal;
+}
+p{
+
+}
+ul, li{
+	margin:0px;
+	padding:0px;
+}
+a{
+	color:#aaeeff;
+}
+#backstrip{
+
+}
+#container{
+	width:1000px;
+	margin:0px auto;
+	min-height:900px;
+	box-shadow: 0px 0px 20px #555;	
+	-moz-box-shadow:  0px 0px 20px #555;
+	-webkit-box-shadow: 0px 0px 20px #555;
+	z-index:200;
+	position:relative;
+	background:#ffffff;		
+}
+#header{
+	width:100%;
+	height:140px;
+	position:relative;
+}
+#headertop{
+	width:40%;
+	height:10px;
+	background: -webkit-gradient(linear, left top, left bottom, from(#555555), to(#000000));
+	background: -moz-linear-gradient(top, #224477, #aaeeff);
+	filter:progid:DXImageTransform.Microsoft.Gradient(endColorstr='#aaeeff', startColorstr='#224477', gradientType='0');
+	border-radius:0px 0px 5px 0px;
+	float:left;	
+}
+#companyname{
+	position:absolute;	
+	top:30px;
+	left:10px;
+	width:500px;
+}
+
+#name h1{
+	color:#555555;
+	text-shadow:2px 2px 2px #cccccc;
+	font-size:30px;
+}
+#name span{
+	font-size:15px;
+	color:#aa5555;
+	font-weight:bold;
+}
+#name img{
+	float:left;
+	margin-right:10px;
+}
+#search{
+	position:absolute;	
+	top:50px;
+	right:25px;
+}
+.greencpyname{
+	color:#ee9900;
+}
+.bluecpyname{
+	color:#000055;
+}
+#titletabs{
+	float:right;
+	margin:2px 25px;
+	padding:5px;
+	text-align:right;
+	font-size:15px;
+	font-weight:bold;
+}
+#titletabs ul{
+	margin:0px;
+	padding:0px;
+}
+#titletabs ul li{
+	margin:0px;
+	padding:0px;
+	display:inline;
+}
+#titletabs ul li a{
+	text-decoration:none;
+	color:#555555;
+	float:left;	
+	padding:0px 5px 5px 5px;
+	font-size:11px;
+	text-decoration:underline;
+}
+#titletabs ul li a:hover{
+
+}
+.create{
+	color:#5555ff;
+	padding:2px 0px;
+	float:right;
+	font-size:11px;	
+}
+#targetlayer{
+	color:#ff0000;
+}
+#banner{
+	width:100%;
+	height:294px;
+	margin-bottom:10px;
+	border-bottom:10px solid #ccc;
+}
+#bottom{
+	clear:both;
+}
+#back{
+	padding: 5px;
+	display: block;
+	margin:5px;
+	float:left;
+}
+#bottomleft{
+	width: 75%;
+	min-height: 450px;
+	float: left;
+}
+#bottomright{
+	width:24%;
+	min-height:500px;
+	float:right;	
+	margin:0px 10px 0px 0px;
+	background:#eeeeee;
+}
+#bottomlogin{
+	float:left;
+	margin:15px;
+	min-height:600px;
+}
+.bottomleftbox{
+	width:250px;
+	min-height:200px;
+	float:left;
+	min-height:150px;
+}
+.bottomleftboxfull{
+	width:95%;
+	margin:10px 10px 0px 10px;
+	padding:10px 10px 0px 10px;
+	min-height:300px;
+	float:left;
+}
+.niceinput{
+	width:300px;
+	padding:5px;
+	margin-top:5px;
+	border:1px solid #cccccc;
+}
+.nicebtn{
+	width:150px;
+	padding:5px;
+	background: -webkit-gradient(linear, left top, left bottom, from(#224477), to(#aaeeff));
+	background: -moz-linear-gradient(top, #224477, #aaeeff);
+	filter:progid:DXImageTransform.Microsoft.Gradient(endColorstr='#aaeeff', startColorstr='#224477', gradientType='0');
+	border:0px;
+	color:#ffffff;
+	box-shadow: 2px 2px 1px #999;	
+	-moz-box-shadow:  2px 2px 1px #999;
+	-webkit-box-shadow: 2px 2px 1px #999;		
+}
+.searchnicebtn{
+	width:100px;
+	padding:7px;
+	background: -webkit-gradient(linear, left top, left bottom, from(#224477), to(#002255));
+	background: -moz-linear-gradient(top, #224477, #aaeeff);
+	filter:progid:DXImageTransform.Microsoft.Gradient(endColorstr='#aaeeff', startColorstr='#224477', gradientType='0');
+	border:0px;
+	color:#ffffff;
+	border-radius:0px 5px 5px 0px;
+}
+#bottomleftlinks{
+	width:20%;
+	float:left;
+	margin:0px 0px 5px 0px;
+	border-top:1px solid #eeeeee;	
+}
+.active{
+	background:#eeeeee;
+	color:#ffffff;
+	font-weight:bold;
+}
+#bottomleftlinks a{
+	display:block;
+	border-bottom:1px solid #eeeeee;
+	color:#000000;
+	padding:10px;
+	text-decoration:none;
+}
+#bottomleftlinks a:hover{
+	background:#eeeeee;
+	font-weight:bold;
+}
+#bottomcenter{
+	width:53%;
+	float:left;	
+	min-height:600px;
+	margin-bottom:10px;
+	border:1px solid #eeeeee;
+	-moz-box-shadow: inset 0px 0px 5px 1px #999;
+	-webkit-box-shadow: inset 0px 0px 5px 1px #999;	
+	box-shadow: inset 1px 1px 2px #999999;	
+}
+#bottomcenterinner{
+	padding:10px;	
+}
+#bottomcenter h1{
+	color:#222255;	
+	border-bottom:1px solid #555588;
+	padding-bottom:10px;
+}
+#bottomcenter h2{
+	color:#885555;	
+	font-size:17px;
+}
+#bottomcenter p{	
+	font-size:12px;
+}
+.bottomrightbox{
+	padding:10px 10px 0px 10px;
+	float:left;
+	
+}
+.bottomboxinner{
+	width:100%;
+	margin:15px;
+}
+.bottomboxinner a{
+	font-size:11px;
+	color:#555555;
+	padding:3px;
+	display:block;
+}
+.world{
+	width:50px;
+	height:50px;
+	float:left;
+}
+.worldesc{
+	width:180px;
+	min-width:120px;
+	float:left;
+	color:#555555;
+
+}
+.worldesc2{
+	width:100%;
+	margin:15px 0px 0px 0px;
+	border-bottom:1px solid #cccccc;	
+	font-size:11px;	
+}
+#worldescfull{
+	width:100%;
+	min-height:300px;
+	float:left;
+	margin:15px 0px 0px 0px;
+	color:#555555;
+	font-size:12px;
+}
+#leftnav{
+	width:150px;
+	float:left;
+	line-height:18px;
+}
+#leftnav ul, li{
+	list-style-type:none;
+	margin:0px;
+	padding:0px;
+}
+#leftnav ul li a{
+	display:block;
+	margin-top:2px;
+	padding:5px;
+	text-decoration:none;
+	color:#ffffff;
+	background: #333333;
+}
+#leftnav ul li a:hover{
+	background: #ffffff;
+	color:#555555;
+}
+#rightdesc{
+	background:#333333;
+	width:470px;
+	min-height:250px;
+	float:right;
+	padding:10px;
+	color:#000000;
+}
+#rightdesc h1{
+	color:#ee9900;
+}
+
+#rightdesc td{
+	color:#ffffff;
+}
+.worldesc p a{
+	color:#ee9900;
+	margin-top:10px;
+	display:block;
+}
+.bottomlinks{
+	width:200px;
+	margin:20px 5px 10px 10px;
+	float:left;
+}
+.bottomlinksinner{
+	width:100%;
+	float:left;
+}
+.bottomlinksinner ul{
+	margin:5px 0px 0px 18px;
+	padding:0px;
+}
+.bottomlinksinner ul li{
+	color:#cc7700;
+}
+.bottomlinksinner ul li a{
+	font-size:12px;
+	color:#ee9900;
+	font-family:'Museo Sans',Arial,Helvetica,sans-serif;	
+}
+#footer{
+	width:100%;
+	background:#000000;
+}
+#footer h1{
+	color:#ffffff;
+}
+#footerpicbox{
+	width:100px;
+	height:100px;
+	margin:20px;	
+	float:left;
+	box-shadow: 5px 5px 3px 0px rgba(0,0,0,0.4);
+}
+#companyinfo{
+	width:600px;
+	margin:20px;	
+	float:left;	
+}
+
+.thebiginfo{
+	width:550px;
+
+	float:left;
+}
+.theinfo{
+	width:250px;
+	height:100px;
+	float:left;
+	color:#eeeeee;
+	font-size:12px;
+}
+.theinfo p{
+	color:#ffffff;
+}
+.theinfo a{
+	color:#ffff00;
+}
+#footerlinks{
+	margin:0px auto;
+	width:800px;
+	padding:10px;
+}
+#footerlinks ul{
+	margin:0px;
+	padding:0px;
+}
+#footerlinks ul li{
+	display:inline;
+	margin:0px;
+	padding:0px;
+}
+#footerlinks ul li a{
+	color:#ffff00;
+	font-size:12px;
+}
+#footerlinks p{
+	color:#cccccc;
+	font-size:12px;	
+}
+#footerlinksleft{
+	width:70%;
+	margin:0px auto;
+	height:50px;
+	float:left;
+}
+#footer p{
+	width:300px;
+	margin:0px auto;
+	padding:5px;
+	color:#ffffff;
+}
+.footerlinksinner{
+	margin:10px 5px 5px 20px;
+	height:30px;
+}
+
+#footerlinksright{
+	width:48%;
+	height:50px;
+	float:right;
+}
+.redtabheading{
+	min-width:100px;
+	display:block;
+	color:#333333;
+	font-size:22px;
+	text-shadow:1px 1px 2px #ddd;	
+	margin-bottom:5px;
+}
+.redtabheading a{
+	color:#ffffff;
+}
+.seemore{
+	width:80px;
+	padding:5px;
+	margin-top:10px;
+	color:#ffffff;
+	font-size:11px;
+	background: -webkit-gradient(linear, left top, left bottom, from(#224477), to(#002255));
+	background: -moz-linear-gradient(center top, #bbbbbb 2%, #ffffff 20%);
+	filter:progid:DXImageTransform.Microsoft.Gradient(endColorstr='#bbbbbb', startColorstr='#ffffff', gradientType='0');	
+	-moz-box-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+	-webkit-box-shadow: 1px 1px 1px 0px rgba(0,0,0,0.5);
+	box-shadow:  1px 1px 1px 0px rgba(0,0,0,0.5);
+	text-shadow:1px 1px 2px #333;	
+}
+.whitetabheading{
+	color: #ffffff;
+	font-size: 18px;
+	background: -webkit-gradient(linear, left top, left bottom, from(#555555), to(#000000));
+	background: -moz-linear-gradient(center top, #bbbbbb 2%, #ffffff 20%);
+	filter:progid:DXImageTransform.Microsoft.Gradient(endColorstr='#bbbbbb', startColorstr='#ffffff', gradientType='0');
+	padding: 3px 0px 3px 8px;
+	box-shadow:2px 2px 3px #000000;
+}
+.whitetabheading a{
+	color:#ffffff;
+	text-decoration:none;
+}
+
+
+.list{
+	padding:2px;
+}
+
+/* 
+	LEVEL ONE
+*/
+ul.dropdown{
+	position: absolute;
+	bottom:0px;
+	z-index:200;
+	width:100%;
+	background:#eeeeee;
+}
+ul.dropdown li {
+	float: left; 
+	zoom: 1;
+}
+ul.dropdown a:hover{ 
+	background:#ffffff;
+	color:#000000;
+}
+ul.dropdown a:active{
+	color: #ffa500;
+}
+ul.dropdown li a{
+	display: block;
+	padding:10px 20px;
+	text-decoration:none;	
+	margin-right:1px;
+	color:#ffffff;
+	background: -webkit-gradient(linear, left top, left bottom, from(#555555), to(#000000));
+	background: -moz-linear-gradient(center top, #bbbbbb 2%, #ffffff 20%);
+	filter:progid:DXImageTransform.Microsoft.Gradient(endColorstr='#bbbbbb', startColorstr='#ffffff', gradientType='0');	
+}
+ul.dropdown li a.activepage{
+	background: -webkit-gradient(linear, left top, left bottom, from(#000099), to(#000055));
+	background: -moz-linear-gradient(top, #000099, #000055);
+	filter:progid:DXImageTransform.Microsoft.Gradient(endColorstr='#000055', startColorstr='#000099', gradientType='0');
+	color:#000000;
+}
+ul.dropdown li:last-child a         { } /* Doesn't work in IE */
+ul.dropdown li.hover, ul.dropdown li:hover {
+	position: relative; 
+}
+
+
+
+/* 
+	LEVEL TWO
+*/
+ul.dropdown ul{
+	width: 220px; 
+	visibility: hidden; 
+	position: absolute; 
+	top: 100%; 
+	left: 0; 
+	border-top:1px solid #000055;
+}
+ul.dropdown ul li{ 
+	font-weight: normal; 
+	color: #000; 
+	float: none; 
+}
+									  
+                                    /* IE 6 & 7 Needs Inline Block */
+ul.dropdown ul li a{ 
+	width: 100%; 
+	display: inline-block;
+	border-radius:none;
+	background: #ffffff;
+	border:1px solid #dddddd;
+	border-top:none;
+	color:#000055;
+	text-shadow:none;
+	box-shadow:none;		
+	font-weight:normal;
+} 
+ul.dropdown ul li a:hover{ 
+	background: #eeeeee;
+	color:#000000;
+}
+
+/* 
+	LEVEL THREE
+*/
+ul.dropdown ul ul 					{ left: 100%; top: 0; }
+ul.dropdown li:hover > ul 			{ visibility: visible; }
+
+#sendemail textarea{
+	width:100%;
+	height:100px;
+}

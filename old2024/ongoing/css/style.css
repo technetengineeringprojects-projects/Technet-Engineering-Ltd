@@ -1,0 +1,409 @@
+body{
+	padding:0px;
+	margin:0px;
+    background: url(../images/background.jpg) center top no-repeat;
+	font-family:Arial;
+	color:#414141;
+}
+#login{
+	width:300px;
+	margin:250px auto;
+}
+#container{
+	width:960px;
+	margin:0px auto;
+}
+#header{
+	width:100%;
+	height:100px;
+	margin:0px auto;
+	background:#ffffff;
+	position:relative;
+	box-shadow:0px 0px 10px #555555;
+}
+#header .logo{
+	position:absolute;
+	margin:0px;
+	padding:0px;
+	top:10px;
+	left:30px;
+}
+
+#header h2{
+	position:absolute;
+	color:#555555;
+	font-size:25px;
+	margin:0px;
+	padding:0px;
+	top:30px;
+	right:50px;
+	font-family: 'BelgranoRegular';
+}
+#header h3{
+	position:absolute;
+	color:#888;
+	font-size:15px;
+	margin:0px;
+	padding:0px;
+	top:60px;
+	right:50px;
+}
+#menubar{
+	width:100%;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #00aba3), color-stop(100%, #004441));
+    background: -webkit-linear-gradient(top, #00aba3, #004441);
+    background: -moz-linear-gradient(top, #00aba3, #004441);
+    background: -ms-linear-gradient(top, #00aba3, #004441);
+    background: -o-linear-gradient(top, #00aba3, #004441);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#00aba3', endColorstr='#004441');
+    -ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr='#00aba3', endColorstr='#004441')";
+    background: linear-gradient(top, #00aba3, #004441);
+	margin:0px;
+	padding:0px;
+height:40px;	
+}	
+#menubar ul{
+	margin:0px;
+	padding:0px;
+}
+#menubar ul li{
+	margin:0px;
+	padding:0px;
+	list-style-type:none;
+	line-height:40px;
+
+}
+
+#menubar ul li a{
+	text-decoration:none;
+	font-size:12px;	
+	line-height:40px;
+	color:#ffffff;
+}
+#menubar ul li a:hover{
+	background:#004441;
+}
+#banner{
+	width:100%;
+	height:336px;
+	margin:0px auto;
+	box-shadow:0px 0px 10px #555555;
+}
+#bottombanner{
+	width:100%;
+	height:135px;
+	margin:0px auto;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #00aba3), color-stop(100%, #004441));
+    background: -webkit-linear-gradient(top, #00aba3, #004441);
+    background: -moz-linear-gradient(top, #00aba3, #004441);
+    background: -ms-linear-gradient(top, #00aba3, #004441);
+    background: -o-linear-gradient(top, #00aba3, #004441);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#00aba3', endColorstr='#004441');
+    -ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr='#00aba3', endColorstr='#004441')";
+    background: linear-gradient(top, #00aba3, #004441);
+}
+.bottombannertabs{
+	width:300px;
+	height:105px;
+	margin:15px 0px 15px 15px;
+	/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#0e0e0e+0,7d7e7d+22 */
+	background: rgb(14,14,14); /* Old browsers */
+	background: -moz-linear-gradient(top,  #cccccc) 50%, #ffffff 0%); /* FF3.6-15 */
+	background: -webkit-linear-gradient(top,  #cccccc 50%,#ffffff 0%); /* Chrome10-25,Safari5.1-6 */
+	background: linear-gradient(to bottom,  #eeeeee 22%,#dddddd 70%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#999999', endColorstr='#ffffff',GradientType=0 ); /* IE6-9 */
+	float:left;
+	position:relative;
+	box-shadow:0px 0px 10px #555555;
+}
+.bottombannertabimage{
+	border-right:1px solid #cccccc;
+	width:120px;
+	background:#ffffff;
+}
+.tabimage{
+	margin:10px;
+}
+.bottombannertabs h3{
+	position:absolute;
+	top:15px;
+	left:130px;
+	margin:0px;
+	padding:0px;
+	font-size:15px;
+	color:#3399cc;
+	font-family: 'BelgranoRegular';	
+	text-transform: uppercase;
+}
+.bottombannertabs p{
+	position:absolute;
+	top:55px;
+	left:130px;
+	margin:0px;
+	padding:0px;
+	font-weight:normal;
+	font-size:12px;
+	color:#777777;
+}
+.arrow{
+	position:absolute;
+	bottom:10px;
+	right:10px;
+}
+#bottom{
+	width:100%;
+
+	background:#ffffff;
+	box-shadow:0px 0px 10px #555555;
+}
+#bottomleft{
+	width:65%;
+	float:left;
+}
+#bottomright{
+	width:34%;
+	float:right;
+}
+#bottomintro{
+	margin:15px;
+}
+#bottom h2{
+	margin:15px 0px 0px 0px;
+	padding:0px;
+    color: #00aba3;	
+	font-family: 'BelgranoRegular';
+	font-weight:normal;
+}
+#bottomintro p{
+	margin-top:10px;
+	padding:0px;
+    font-size: 12px;
+    color: #8e8e8e;
+    line-height: 1.5;
+    margin: 5px 0px 10px 0px;	
+}
+#bottomgetstarted{
+	margin:15px 15px 30px 15px;
+	background: -webkit-linear-gradient(top, #00aba3, #004441);
+	float:left;	
+	color:#ffffff;
+}
+#bottomgetstartedleft{
+	width:55%;	
+	float:left;
+}
+#bottomgetstartedright{
+	width:40%;	
+	float:left;
+	margin:10px;	
+}
+#bottomgetstarted h2{
+	margin:10px;
+	padding:0px;
+	font-weight:normal;
+	font-size:17px;
+	color:#ffffff;
+}
+#bottomgetstarted p{
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 5px 0px 10px 10px;
+}
+#bottomgetstarted .getstarted{
+	width:90%;
+	display:block;
+	float:right;
+	margin:10px 0px 10px 0px;	
+	padding:10px;
+    background: -webkit-linear-gradient(top, #c3c3c2, #414141);
+	border-radius: 2px;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.65);
+}
+#bottomgetstarted .call{
+	width:100%;
+	display:block;
+	text-align:center;
+	font-size:10px;
+}
+#bottomgetstarted .callno{
+	width:100%;
+	display:block;
+    text-align: center;
+    font-size: 28px;
+    margin: 0px;
+    font-family: 'BelgranoRegular';
+}
+#range{
+	margin:15px;
+}
+.rangediv{
+	float:left;
+}
+#alliance{
+	margin:15px;
+	clear:both;
+}
+#alliance img{
+	border:3px solid #dddddd;
+	margin:10px 0px 10px 0px;
+	display:block;
+}
+#range ul{
+	margin:10px;
+	padding:0px;
+}
+#range li{
+    font-size: 13px;
+    line-height: 1.5;
+	list-style-type:none;
+}
+#range li a{
+    text-decoration:none;
+	color:#333;
+}
+#range ul li a{
+	font-weight:bold;
+}
+#range ul li ul li a{
+	font-weight:normal;
+}
+#range a:hover{
+	text-decoration:underline;
+}
+#articles{
+	border:1px solid #cccccc;
+	margin:15px 15px 15px 0px;	
+}
+#articles h2{
+	background:#004441;
+	margin:0px ;
+	padding:10px;
+	font-size:20px;
+	text-align:center;
+	color:#ffffff;
+	font-weight:normal;
+}
+#articles h3{
+	font-size:15px;
+	margin:10px;
+	font-weight:normal;
+	color:#00aba3;
+}
+#articles p{
+	font-size:13px;
+	margin:10px 10px 20px 10px;
+	color:#666666;
+}
+#articles a{
+	text-decoration:none;
+}
+.readmore{
+	display:block;
+	margin-top:10px;
+	color:#00aba3;
+}
+#footer{
+	border-top:10px solid #cccccc;
+	background:#ffffff;
+	height:300px;
+	margin-top:20px;
+}
+#footerinner{
+	width:960px;
+	margin:0px auto;
+	margin-top:20px;
+	position:relative;
+	height:280px;
+}
+#footerinner a{
+	color:#00aba3;
+	text-decoration:none;
+}
+#footerinner ul{
+	margin:0px;
+	padding:0px;
+}
+#footerinner ul li{
+	margin:0px;
+	padding:0px;
+	list-style-type:none;
+}
+#footerinner ul li a{
+	text-decoration:none;
+	color:#555555;
+	font-size:12px;
+}
+#footerinner ul li a:hover{
+	text-decoration:underline;
+}
+.footerblock{
+	float:left;
+	width:20%;
+}
+.copy{
+	clear:both;
+	text-align:center;
+	position:absolute;
+	bottom:20px;
+	margin-left:300px;
+	font-size:12px;
+	color:#555555;
+}
+/* 
+	LEVEL ONE
+*/
+ul.dropdown{
+	z-index:200;
+}
+ul.dropdown li {
+	float: left; 
+	zoom: 1;
+}
+ul.dropdown li  a{
+	padding:10px;
+}
+ul.dropdown a:hover{ 
+	background:#ffffff;
+	color:#000000;
+}
+ul.dropdown a:active{
+	color: #ffa500;
+}
+
+ul.dropdown li.hover, ul.dropdown li:hover {
+	position: relative; 
+}
+
+
+
+/* 
+	LEVEL TWO
+*/
+ul.dropdown ul{	
+	visibility:hidden;
+	position: absolute; 
+	top: 100%; 
+	left: 0; 
+	z-index:200;
+}
+ul.dropdown ul li{ 
+	font-weight: normal; 
+	color: #000; 
+	float: none; 
+}
+ul.dropdown ul li a{ 
+	width: 200px; 
+	display: block;
+	color:#000000 !important;
+	background:#ffffff;
+	padding:0px 0px 0px 10px;
+} 
+ul.dropdown ul li a:hover{ 
+	background:#ccc !important
+} 
+
+/* 
+	LEVEL THREE
+*/
+ul.dropdown ul ul 					{ left: 100%; top: 0; }
+ul.dropdown li:hover > ul 			{ visibility: visible; }

@@ -1,0 +1,4 @@
+AuthType Basic
+AuthName "QuickMedia Site Builder"
+require valid-user
+AuthUserFile "/home/socialme/.htpasswds/public_html/edit/passwd"

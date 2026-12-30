@@ -1,0 +1,215 @@
+
+html[lang="fr"] #wb_header { height: 150px; }
+html[lang="fr"] #wb_header > .wb_cont_bg { background: transparent none repeat scroll left top; }
+html[lang="fr"] #wb_main { height: 1935px; padding-bottom: 80px; }
+html[lang="fr"] #wb_main > .wb_cont_bg { background: #ffffff none repeat-x scroll left top; }
+html[lang="fr"] #wb_footer { height: 150px; }
+html[lang="fr"] #wb_footer > .wb_cont_bg { background: transparent none repeat scroll left top; }
+body { background: #ffffff none repeat-x scroll center top; background-size: auto auto; }
+.wb_sbg { background: transparent none repeat-x center bottom; }
+html[lang="fr"] body, html[lang="fr"] .wb_sbg { min-width: 320px; min-height: 2235px; }
+html[lang="fr"] .wb_cont_inner { width: 320px; height: 100%; }
+html[lang="fr"] .wb_cont_bg { width: 320px; margin-left: -160px; }
+html[lang="fr"] .root { height: 2235px; overflow: hidden; min-height: 2235px; }
+#wb_element_instance611 .btn-collapser { display: inline-block; margin-top: 0px; background-color: #ffffff; border-color: #0d0d0d; }
+#wb_element_instance611 .btn-collapser > .icon-bar { background-color: #0d0d0d; }
+#wb_element_instance611 .btn-collapser:hover { background-color: #ffffff; border-color: #0d99df; }
+#wb_element_instance611 .btn-collapser:hover > .icon-bar { background-color: #0d99df; }
+#wb_element_instance611 { top: 120px; left: 10px; min-width: 280px; width: 280px; min-height: 29px; height: 29px; display: block; z-index: 491; }
+#wb_element_instance611 ul { background: #ffffff none repeat left top; border-top: 6px none #000000; border-right: 7px none #000000; border-bottom: 6px none #000000; border-left: 6px none #000000; }
+#wb_element_instance611 > ul { display: none; }
+#wb_element_instance611.collapse-expanded > ul { display: block; float: none; height: auto; overflow: hidden; overflow-y: auto; }
+#wb_element_instance611.collapse-expanded > ul > li { display: block; }
+#wb_element_instance611.collapse-expanded li > ul { position: static; }
+#wb_element_instance611.collapse-expanded li.active > ul { display: block!important; }
+#wb_element_instance611.collapse-expanded li.over > ul { display: block!important; }
+#wb_element_instance611, #wb_element_instance611 ul { text-align: left; }
+#wb_element_instance611 ul ul { background: #f2f4f5 none repeat left top; }
+#wb_element_instance611 li { margin: 10px 4px 10px 30px; }
+#wb_element_instance611 li a { text-transform: uppercase; border-top: 0px none #ffffff; border-right: 0px none #000000; border-bottom: 1px solid #ffffff; border-left: 0px none #000000; padding: 10px 4px 10px 15px; font: normal bold 12px 'Open Sans',sans-serif; text-decoration: none; color: #0d0d0d; line-height: 14px; background: transparent none repeat left top; }
+#wb_element_instance611 li.over > a, #wb_element_instance611 li:focus > a { border: 0px none #000000; font: normal bold 12px 'Open Sans',sans-serif; text-decoration: underline; color: #0d99df; line-height: 14px; background: transparent none repeat left top; }
+#wb_element_instance611 li.active > a { border: 0px none #000000; font: normal bold 12px 'Open Sans',sans-serif; text-decoration: none; color: #ffffff; line-height: 14px; background: #52d4d4 none repeat left top; }
+#wb_element_instance611:not(.collapse-expanded) .vmenu ul.open-left,#wb_element_instance611:not(.collapse-expanded) .hmenu ul.open-left { left: auto; right: 100%; }
+#wb_element_instance611:not(.collapse-expanded) .hmenu > li > ul.open-left { left: auto; right: 0; }
+#wb_element_instance612 { top: 10px; left: 10px; min-width: 236px; width: 236px; min-height: 100px; height: 100px; display: block; z-index: 248; overflow: hidden; }
+#wb_element_instance612 img { width: 235px; height: 100px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+#wb_element_instance613 p:last-child { margin-bottom: 0; }
+#wb_element_instance613 { top: 130px; left: 0px; min-width: 320px; width: 320px; min-height: 24px; height: 24px; display: none; z-index: 340; }
+#wb_element_instance614 { top: 116px; left: 0px; min-width: 1197px; width: 1197px; min-height: 399px; height: 399px; display: block; z-index: 344; background: #000000; touch-action: manipulation; }
+#wb_element_instance615 > .wb-elm-line { margin: 1px 0 0 0; width: 100%; height: 1px; left: 0; top: 50%; border-top: 5px solid #0a90f7;; }
+#wb_element_instance615 { top: 85px; left: 0px; min-width: 1199px; width: 1199px; min-height: 49px; height: 49px; display: block; z-index: 345; }
+#wb_element_instance616 { top: 100px; left: 50px; min-width: 112px; width: 112px; min-height: 22px; height: 22px; display: block; z-index: 10347; }
+#wb_element_instance616 img { width: 112px; height: 22px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance617 { top: 10px; left: 10px; min-width: 200px; width: 200px; min-height: 80px; height: 80px; display: block; z-index: 358; }
+#wb_element_instance617 img { width: 200px; height: 80px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance618 { top: 10px; left: 990px; min-width: 43px; width: 43px; min-height: 42px; height: 42px; display: block; z-index: 349; }
+#wb_element_instance618 img { width: 43px; height: 42px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance619 { top: 10px; left: 1040px; min-width: 46px; width: 46px; min-height: 42px; height: 42px; display: block; z-index: 350; overflow: hidden; }
+#wb_element_instance619 img { width: 45px; height: 42px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+#wb_element_instance620 { top: 10px; left: 1090px; min-width: 44px; width: 44px; min-height: 42px; height: 42px; display: block; z-index: 351; }
+#wb_element_instance620 img { width: 44px; height: 42px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance621 p:last-child { margin-bottom: 0; }
+#wb_element_instance621 { top: 80px; left: 10px; min-width: 310px; width: 310px; min-height: 24px; height: 24px; display: block; z-index: 353; }
+#wb_element_instance622 { top: 5px; left: 9px; min-width: 160px; width: 160px; min-height: 62px; height: 62px; display: block; z-index: 357; }
+#wb_element_instance622 > .wb_shp { background: #ffffff none repeat scroll left top; background-size: auto auto; border: 5px none #c0c0c0; opacity: 0.95; border-radius: 10px 10px 10px 10px; -moz-border-radius: 10px 10px 10px 10px; -webkit-border-radius: 10px 10px 10px 10px; width: 160px; height: 62px; }
+#wb_element_instance623 { top: 0px; left: 0px; min-width: 1200px; width: 1200px; min-height: 100px; height: 100px; display: block; z-index: 267; }
+#wb_element_instance623 > .wb_shp { background: #0590fa none repeat scroll left top; background-size: auto auto; border: 5px none #c0c0c0; opacity: 0.95; border-radius: 0px 0px 0px 0px; -moz-border-radius: 0px 0px 0px 0px; -webkit-border-radius: 0px 0px 0px 0px; width: 1200px; height: 100px; }
+#wb_element_instance624 { top: 20px; left: 30px; min-width: 250px; width: 250px; min-height: 260px; height: 260px; display: block; z-index: 85; }
+#wb_element_instance624 img { width: 250px; height: 260px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance625 p:last-child { margin-bottom: 0; }
+#wb_element_instance625 { top: 290px; left: 20px; min-width: 280px; width: 280px; min-height: 32px; height: 32px; display: block; z-index: 83; }
+#wb_element_instance626 p:last-child { margin-bottom: 0; }
+#wb_element_instance626 { top: 340px; left: 20px; min-width: 280px; width: 280px; min-height: 1515px; height: 1515px; display: block; z-index: 84; }
+#wb_element_instance627 { top: 487px; left: 0px; display: block; z-index: 9000; }
+#wb_element_instance628 { top: 120px; left: 0px; display: block; z-index: 9999; }
+html[lang="af"] #wb_header { height: 150px; }
+html[lang="af"] #wb_header > .wb_cont_bg { background: transparent none repeat scroll left top; }
+html[lang="af"] #wb_main { height: 1935px; padding-bottom: 80px; }
+html[lang="af"] #wb_main > .wb_cont_bg { background: #ffffff none repeat-x scroll left top; }
+html[lang="af"] #wb_footer { height: 150px; }
+html[lang="af"] #wb_footer > .wb_cont_bg { background: transparent none repeat scroll left top; }
+html[lang="af"] body, html[lang="af"] .wb_sbg { min-width: 320px; min-height: 2235px; }
+html[lang="af"] .wb_cont_inner { width: 320px; height: 100%; }
+html[lang="af"] .wb_cont_bg { width: 320px; margin-left: -160px; }
+html[lang="af"] .root { height: 2235px; overflow: hidden; min-height: 2235px; }
+#wb_element_instance629 .btn-collapser { display: inline-block; margin-top: 0px; background-color: #ffffff; border-color: #0d0d0d; }
+#wb_element_instance629 .btn-collapser > .icon-bar { background-color: #0d0d0d; }
+#wb_element_instance629 .btn-collapser:hover { background-color: #ffffff; border-color: #0d99df; }
+#wb_element_instance629 .btn-collapser:hover > .icon-bar { background-color: #0d99df; }
+#wb_element_instance629 { top: 120px; left: 10px; min-width: 280px; width: 280px; min-height: 29px; height: 29px; display: block; z-index: 491; }
+#wb_element_instance629 ul { background: #ffffff none repeat left top; border-top: 6px none #000000; border-right: 7px none #000000; border-bottom: 6px none #000000; border-left: 6px none #000000; }
+#wb_element_instance629 > ul { display: none; }
+#wb_element_instance629.collapse-expanded > ul { display: block; float: none; height: auto; overflow: hidden; overflow-y: auto; }
+#wb_element_instance629.collapse-expanded > ul > li { display: block; }
+#wb_element_instance629.collapse-expanded li > ul { position: static; }
+#wb_element_instance629.collapse-expanded li.active > ul { display: block!important; }
+#wb_element_instance629.collapse-expanded li.over > ul { display: block!important; }
+#wb_element_instance629, #wb_element_instance629 ul { text-align: left; }
+#wb_element_instance629 ul ul { background: #f2f4f5 none repeat left top; }
+#wb_element_instance629 li { margin: 10px 4px 10px 30px; }
+#wb_element_instance629 li a { text-transform: uppercase; border-top: 0px none #ffffff; border-right: 0px none #000000; border-bottom: 1px solid #ffffff; border-left: 0px none #000000; padding: 10px 4px 10px 15px; font: normal bold 12px 'Open Sans',sans-serif; text-decoration: none; color: #0d0d0d; line-height: 14px; background: transparent none repeat left top; }
+#wb_element_instance629 li.over > a, #wb_element_instance629 li:focus > a { border: 0px none #000000; font: normal bold 12px 'Open Sans',sans-serif; text-decoration: underline; color: #0d99df; line-height: 14px; background: transparent none repeat left top; }
+#wb_element_instance629 li.active > a { border: 0px none #000000; font: normal bold 12px 'Open Sans',sans-serif; text-decoration: none; color: #ffffff; line-height: 14px; background: #52d4d4 none repeat left top; }
+#wb_element_instance629:not(.collapse-expanded) .vmenu ul.open-left,#wb_element_instance629:not(.collapse-expanded) .hmenu ul.open-left { left: auto; right: 100%; }
+#wb_element_instance629:not(.collapse-expanded) .hmenu > li > ul.open-left { left: auto; right: 0; }
+#wb_element_instance630 { top: 10px; left: 10px; min-width: 236px; width: 236px; min-height: 100px; height: 100px; display: block; z-index: 248; overflow: hidden; }
+#wb_element_instance630 img { width: 235px; height: 100px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+#wb_element_instance631 p:last-child { margin-bottom: 0; }
+#wb_element_instance631 { top: 130px; left: 0px; min-width: 320px; width: 320px; min-height: 24px; height: 24px; display: none; z-index: 340; }
+#wb_element_instance632 p:last-child { margin-bottom: 0; }
+#wb_element_instance632 { top: 160px; left: 128px; min-width: 200px; width: 200px; min-height: 24px; height: 24px; display: block; z-index: 342; }
+#wb_element_instance633 { top: 116px; left: 0px; min-width: 1197px; width: 1197px; min-height: 399px; height: 399px; display: block; z-index: 344; background: #000000; touch-action: manipulation; }
+#wb_element_instance634 > .wb-elm-line { margin: 1px 0 0 0; width: 100%; height: 1px; left: 0; top: 50%; border-top: 5px solid #0a90f7;; }
+#wb_element_instance634 { top: 85px; left: 0px; min-width: 1199px; width: 1199px; min-height: 49px; height: 49px; display: block; z-index: 345; }
+#wb_element_instance635 { top: 100px; left: 50px; min-width: 112px; width: 112px; min-height: 22px; height: 22px; display: block; z-index: 10347; }
+#wb_element_instance635 img { width: 112px; height: 22px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance636 { top: 10px; left: 10px; min-width: 200px; width: 200px; min-height: 80px; height: 80px; display: block; z-index: 358; }
+#wb_element_instance636 img { width: 200px; height: 80px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance637 { top: 10px; left: 990px; min-width: 43px; width: 43px; min-height: 42px; height: 42px; display: block; z-index: 349; }
+#wb_element_instance637 img { width: 43px; height: 42px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance638 { top: 10px; left: 1040px; min-width: 46px; width: 46px; min-height: 42px; height: 42px; display: block; z-index: 350; overflow: hidden; }
+#wb_element_instance638 img { width: 45px; height: 42px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+#wb_element_instance639 { top: 10px; left: 1090px; min-width: 44px; width: 44px; min-height: 42px; height: 42px; display: block; z-index: 351; }
+#wb_element_instance639 img { width: 44px; height: 42px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance640 p:last-child { margin-bottom: 0; }
+#wb_element_instance640 { top: 80px; left: 10px; min-width: 310px; width: 310px; min-height: 24px; height: 24px; display: block; z-index: 353; }
+#wb_element_instance641 { top: 5px; left: 9px; min-width: 160px; width: 160px; min-height: 62px; height: 62px; display: block; z-index: 357; }
+#wb_element_instance641 > .wb_shp { background: #ffffff none repeat scroll left top; background-size: auto auto; border: 5px none #c0c0c0; opacity: 0.95; border-radius: 10px 10px 10px 10px; -moz-border-radius: 10px 10px 10px 10px; -webkit-border-radius: 10px 10px 10px 10px; width: 160px; height: 62px; }
+#wb_element_instance642 { top: 0px; left: 0px; min-width: 1200px; width: 1200px; min-height: 100px; height: 100px; display: block; z-index: 267; }
+#wb_element_instance642 > .wb_shp { background: #0590fa none repeat scroll left top; background-size: auto auto; border: 5px none #c0c0c0; opacity: 0.95; border-radius: 0px 0px 0px 0px; -moz-border-radius: 0px 0px 0px 0px; -webkit-border-radius: 0px 0px 0px 0px; width: 1200px; height: 100px; }
+#wb_element_instance643 { top: 20px; left: 30px; min-width: 250px; width: 250px; min-height: 260px; height: 260px; display: block; z-index: 85; }
+#wb_element_instance643 img { width: 250px; height: 260px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance644 p:last-child { margin-bottom: 0; }
+#wb_element_instance644 { top: 290px; left: 20px; min-width: 280px; width: 280px; min-height: 32px; height: 32px; display: block; z-index: 83; }
+#wb_element_instance645 p:last-child { margin-bottom: 0; }
+#wb_element_instance645 { top: 340px; left: 20px; min-width: 280px; width: 280px; min-height: 1515px; height: 1515px; display: block; z-index: 84; }
+#wb_element_instance646 { top: 487px; left: 0px; display: block; z-index: 9000; }
+#wb_element_instance647 { top: 120px; left: 0px; display: block; z-index: 9999; }
+
+
+@media (min-width: 768px) {
+}
+
+@media (min-width: 992px) {
+}
+
+@media (min-width: 1200px) {
+	html[lang="fr"] #wb_header { height: 150px; }
+	html[lang="fr"] #wb_main { height: 627px; }
+	html[lang="fr"] #wb_footer { height: 150px; }
+	html[lang="fr"] body, html[lang="fr"] .wb_sbg { min-width: 1200px; min-height: 927px; }
+	html[lang="fr"] .wb_cont_inner { width: 1200px; }
+	html[lang="fr"] .wb_cont_bg { width: 1200px; margin-left: -600px; }
+	html[lang="fr"] .root { height: 847px; overflow: visible; min-height: 927px; }
+	#wb_element_instance611 { top: 36px; left: 210px; min-width: 990px; width: 990px; min-height: 55px; height: 55px; display: block; }
+	#wb_element_instance611 ul { background: transparent none repeat left top; }
+	#wb_element_instance611 .btn-collapser { display: none; }
+	#wb_element_instance611 > ul { display: block; }
+	#wb_element_instance612 { top: 10px; left: 4px; min-width: 236px; width: 236px; min-height: 100px; height: 100px; display: block; overflow: hidden; }
+	#wb_element_instance612 img { width: 235px; height: 100px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+	#wb_element_instance613 { top: 93px; left: 240px; min-width: 700px; width: 700px; min-height: 24px; height: 24px; display: block; }
+	#wb_element_instance614 { top: 116px; left: 0px; min-width: 1197px; width: 1197px; min-height: 399px; height: 399px; display: block; }
+	#wb_element_instance615 { top: 85px; left: 0px; min-width: 1199px; width: 1199px; min-height: 49px; height: 49px; display: block; }
+	#wb_element_instance616 { top: 67px; left: 970px; min-width: 112px; width: 112px; min-height: 22px; height: 22px; display: block; }
+	#wb_element_instance616 img { width: 112px; height: 22px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance617 { top: 6px; left: 9px; min-width: 142px; width: 142px; min-height: 57px; height: 57px; display: block; overflow: hidden; }
+	#wb_element_instance617 img { width: 140px; height: 60px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+	#wb_element_instance618 { top: 30px; left: 970px; min-width: 33px; width: 33px; min-height: 32px; height: 32px; display: block; }
+	#wb_element_instance618 img { width: 33px; height: 32px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance619 { top: 30px; left: 1020px; min-width: 33px; width: 33px; min-height: 30px; height: 30px; display: block; overflow: hidden; }
+	#wb_element_instance619 img { width: 32px; height: 30px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+	#wb_element_instance620 { top: 30px; left: 1077px; min-width: 33px; width: 33px; min-height: 31px; height: 31px; display: block; }
+	#wb_element_instance620 img { width: 33px; height: 31px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance621 { top: 70px; left: 10px; min-width: 210px; width: 210px; min-height: 24px; height: 24px; display: block; }
+	#wb_element_instance622 { top: 5px; left: 9px; min-width: 160px; width: 160px; min-height: 62px; height: 62px; display: block; }
+	#wb_element_instance622 > .wb_shp { width: 160px; height: 62px; }
+	#wb_element_instance623 { top: 0px; left: 0px; min-width: 1200px; width: 1200px; min-height: 100px; height: 100px; display: block; }
+	#wb_element_instance623 > .wb_shp { width: 1200px; height: 100px; }
+	#wb_element_instance624 { top: 20px; left: 30px; min-width: 167px; width: 167px; min-height: 100px; height: 100px; display: block; }
+	#wb_element_instance624 img { width: 167px; height: 100px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance625 { top: 10px; left: 310px; min-width: 870px; width: 870px; min-height: 49px; height: 49px; display: block; }
+	#wb_element_instance626 { top: 70px; left: 310px; min-width: 870px; width: 870px; min-height: 397px; height: 397px; display: block; }
+	#wb_element_instance627 { top: 487px; left: 0px; display: block; }
+	#wb_element_instance628 { top: 120px; left: 0px; display: block; }
+	html[lang="af"] #wb_header { height: 150px; }
+	html[lang="af"] #wb_main { height: 627px; }
+	html[lang="af"] #wb_footer { height: 150px; }
+	html[lang="af"] body, html[lang="af"] .wb_sbg { min-width: 1200px; min-height: 927px; }
+	html[lang="af"] .wb_cont_inner { width: 1200px; }
+	html[lang="af"] .wb_cont_bg { width: 1200px; margin-left: -600px; }
+	html[lang="af"] .root { height: 847px; overflow: visible; min-height: 927px; }
+	#wb_element_instance629 { top: 36px; left: 210px; min-width: 990px; width: 990px; min-height: 55px; height: 55px; display: block; }
+	#wb_element_instance629 ul { background: transparent none repeat left top; }
+	#wb_element_instance629 .btn-collapser { display: none; }
+	#wb_element_instance629 > ul { display: block; }
+	#wb_element_instance630 { top: 10px; left: 4px; min-width: 236px; width: 236px; min-height: 100px; height: 100px; display: block; overflow: hidden; }
+	#wb_element_instance630 img { width: 235px; height: 100px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+	#wb_element_instance631 { top: 93px; left: 240px; min-width: 700px; width: 700px; min-height: 24px; height: 24px; display: block; }
+	#wb_element_instance632 { top: 160px; left: 128px; min-width: 200px; width: 200px; min-height: 24px; height: 24px; display: block; }
+	#wb_element_instance633 { top: 116px; left: 0px; min-width: 1197px; width: 1197px; min-height: 399px; height: 399px; display: block; }
+	#wb_element_instance634 { top: 85px; left: 0px; min-width: 1199px; width: 1199px; min-height: 49px; height: 49px; display: block; }
+	#wb_element_instance635 { top: 67px; left: 970px; min-width: 112px; width: 112px; min-height: 22px; height: 22px; display: block; }
+	#wb_element_instance635 img { width: 112px; height: 22px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance636 { top: 6px; left: 9px; min-width: 142px; width: 142px; min-height: 57px; height: 57px; display: block; overflow: hidden; }
+	#wb_element_instance636 img { width: 140px; height: 60px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+	#wb_element_instance637 { top: 30px; left: 970px; min-width: 33px; width: 33px; min-height: 32px; height: 32px; display: block; }
+	#wb_element_instance637 img { width: 33px; height: 32px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance638 { top: 30px; left: 1020px; min-width: 33px; width: 33px; min-height: 30px; height: 30px; display: block; overflow: hidden; }
+	#wb_element_instance638 img { width: 32px; height: 30px; display: block; position: relative; left: 0px; top: 0px; max-width: inherit; }
+	#wb_element_instance639 { top: 30px; left: 1077px; min-width: 33px; width: 33px; min-height: 31px; height: 31px; display: block; }
+	#wb_element_instance639 img { width: 33px; height: 31px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance640 { top: 70px; left: 10px; min-width: 210px; width: 210px; min-height: 24px; height: 24px; display: block; }
+	#wb_element_instance641 { top: 5px; left: 9px; min-width: 160px; width: 160px; min-height: 62px; height: 62px; display: block; }
+	#wb_element_instance641 > .wb_shp { width: 160px; height: 62px; }
+	#wb_element_instance642 { top: 0px; left: 0px; min-width: 1200px; width: 1200px; min-height: 100px; height: 100px; display: block; }
+	#wb_element_instance642 > .wb_shp { width: 1200px; height: 100px; }
+	#wb_element_instance643 { top: 20px; left: 30px; min-width: 167px; width: 167px; min-height: 100px; height: 100px; display: block; }
+	#wb_element_instance643 img { width: 167px; height: 100px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance644 { top: 10px; left: 310px; min-width: 870px; width: 870px; min-height: 49px; height: 49px; display: block; }
+	#wb_element_instance645 { top: 70px; left: 310px; min-width: 870px; width: 870px; min-height: 397px; height: 397px; display: block; }
+	#wb_element_instance646 { top: 487px; left: 0px; display: block; }
+	#wb_element_instance647 { top: 120px; left: 0px; display: block; }
+}
+
+@media (max-width: 767px) {
+}

@@ -1,0 +1,19 @@
+#container{
+	margin:0px auto;
+	width:900px;
+}
+#logo{
+	margin:0px auto;
+	width:300px;
+}
+#construction{
+	margin:0px auto;
+	width:600px;
+}
+#contact{
+	margin:0px auto;
+	width:600px;
+	font-family:verdana;
+	font-size:18px;
+	text-align:center;
+}
